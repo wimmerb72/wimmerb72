@@ -1,0 +1,15 @@
+# Brady Wimmer
+
+Data engineering team lead and lakehouse architect. 20+ years in data, plus military service.
+
+I build lakehouse platforms on Microsoft Fabric and Databricks, and the team habits that keep them running: written standards, code review, release process and mentoring.
+
+## Recent work
+
+- Led a small team that delivered a healthcare analytics platform on Fabric in about 4.5 months: 7 sources and about 90 gold tables and procedures, reconciled to legacy reports.
+- Migrated a Fabric warehouse to Databricks in under 90 days.
+- Cut platform cost by 47%.
+
+## Focus
+
+Kimball modeling, medallion architecture, T-SQL, PySpark, Power BI, Azure.
