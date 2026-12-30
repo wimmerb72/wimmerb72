@@ -13,3 +13,7 @@ I build lakehouse platforms on Microsoft Fabric and Databricks, and the team hab
 ## Focus
 
 Kimball modeling, medallion architecture, T-SQL, PySpark, Power BI, Azure.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/brady-wimmer-87b9591/)
