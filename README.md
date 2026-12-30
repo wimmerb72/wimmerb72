@@ -1,6 +1,6 @@
 # Brady Wimmer
 
-I lead data engineering teams and design the lakehouse platforms they run, with 20+ years in data across healthcare, financial services, federal government and insurance. Most recently I led a cross-functional team that built a metadata-driven Microsoft Fabric platform for a regional healthcare system, with PHI security designed in and revenue cycle and provider analytics on top. Before that, I moved a CPA advisory firm from Fabric to Databricks in under 90 days with zero reporting downtime, cut platform costs 47% and shipped natural-language search over 75,000+ engagements. I raise teams through written standards, code review and mentoring, and I explain trade-offs in plain terms to engineers and executives. Retired U.S. military veteran.
+I lead data engineering teams and build AI-ready lakehouse platforms on Databricks and Microsoft Fabric, with 20+ years in data. My recent work includes retrieval-augmented (RAG) search over 75,000+ engagements with Mosaic AI Vector Search, AI-driven revenue forecasting, and Unity Catalog governance with lineage, role-based access and data quality enforcement across analytics and LLM workloads. I moved a CPA advisory firm from Fabric to Databricks in under 90 days with zero reporting downtime and cut platform costs 47%. Most recently I led a team that built a metadata-driven Fabric platform for a regional healthcare system, with PHI security and Direct Lake semantic models. I mentor engineers on lakehouse and AI patterns through written standards and code review. Retired U.S. military veteran.
 
 ## Featured project
 
@@ -8,7 +8,7 @@ I lead data engineering teams and design the lakehouse platforms they run, with 
 
 ## Focus
 
-Kimball modeling, medallion architecture, T-SQL, PySpark, Power BI, Azure.
+Databricks (Unity Catalog, Delta Lake, Lakeflow, Mosaic AI, Genie), Microsoft Fabric, Power BI, PySpark, SQL, dbt, Claude Code and GitHub Copilot.
 
 ## Certifications
 
