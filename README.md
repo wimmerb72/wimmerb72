@@ -14,6 +14,10 @@ I build lakehouse platforms on Microsoft Fabric and Databricks, and the team hab
 
 Kimball modeling, medallion architecture, T-SQL, PySpark, Power BI, Azure.
 
+## Certifications
+
+[Google IT Automation with Python](https://coursera.org/verify/professional-cert/BJHTRZ5D223U), 2025
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/brady-wimmer-87b9591/)
